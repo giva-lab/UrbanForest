@@ -1,0 +1,4 @@
+pymc==6.3.2
+pytensor==3.3.2
+arviz>=0.20,<1
+-r requirements.txt

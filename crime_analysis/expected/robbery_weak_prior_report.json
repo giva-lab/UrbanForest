@@ -1,0 +1,13 @@
+{
+  "outcome": "robbery_weak_prior",
+  "outcome_column": "robbery_n",
+  "events": 2533,
+  "elapsed_minutes": 507.2127279082934,
+  "divergences": 0,
+  "max_split_rhat_fixed_and_scale": 1.0038793996946531,
+  "residual_moran_70_72m": 0.0024052935340186836,
+  "nb1_vegetation": -0.005500779374658235,
+  "nb1_shadow": -0.00014127670505701277,
+  "spatial_vegetation": -0.002409013102522346,
+  "spatial_shadow": 0.0006758505395607071
+}

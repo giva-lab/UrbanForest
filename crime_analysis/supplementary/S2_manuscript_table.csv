@@ -1,0 +1,22 @@
+Outcome,Parameter,Bulk ESS,Rank-normalized \hat R
+Aggregate,\texttt{intercept},"1,884.8",1.0010
+Aggregate,\texttt{beta[veg_pct]},"6,126.7",1.0001
+Aggregate,\texttt{beta[shadow_pct]},"6,938.7",1.0017
+Aggregate,\texttt{beta[distancia_marco_zero]},423.7,1.0071
+Aggregate,\texttt{sigma_spatial},745.5,1.0066
+Aggregate,\texttt{sigma_iid},316.6,1.0171
+Aggregate,\texttt{alpha_nb1},"7,721.4",1.0004
+Theft,\texttt{intercept},"1,290.7",1.0028
+Theft,\texttt{beta[veg_pct]},"6,269.3",1.0003
+Theft,\texttt{beta[shadow_pct]},"8,510.6",0.9999
+Theft,\texttt{beta[distancia_marco_zero]},425.2,1.0107
+Theft,\texttt{sigma_spatial},578.1,1.0047
+Theft,\texttt{sigma_iid},236.2,1.0133
+Theft,\texttt{alpha_nb1},"8,262.5",1.0002
+Robbery,\texttt{intercept},"7,651.2",1.0000
+Robbery,\texttt{beta[veg_pct]},"13,429.8",1.0002
+Robbery,\texttt{beta[shadow_pct]},"15,988.2",1.0000
+Robbery,\texttt{beta[distancia_marco_zero]},"1,300.8",1.0035
+Robbery,\texttt{sigma_spatial},"2,014.1",1.0023
+Robbery,\texttt{sigma_iid},"1,657.5",1.0028
+Robbery,\texttt{alpha_nb1},"14,529.6",1.0001

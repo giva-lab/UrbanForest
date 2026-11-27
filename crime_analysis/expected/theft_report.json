@@ -1,0 +1,13 @@
+{
+  "outcome": "theft",
+  "outcome_column": "theft_n",
+  "events": 12172,
+  "elapsed_minutes": 357.11358607610066,
+  "divergences": 0,
+  "max_split_rhat_fixed_and_scale": 1.0142236855474756,
+  "residual_moran_70_72m": 0.0494343334311197,
+  "nb1_vegetation": -0.003905747581598558,
+  "nb1_shadow": 0.003953068077396948,
+  "spatial_vegetation": -0.000998456776472622,
+  "spatial_shadow": 0.0040895292940453555
+}

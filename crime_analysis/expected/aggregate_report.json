@@ -1,0 +1,13 @@
+{
+  "outcome": "aggregate",
+  "outcome_column": "veiculo_n",
+  "events": 14705,
+  "elapsed_minutes": 354.5691153526306,
+  "divergences": 0,
+  "max_split_rhat_fixed_and_scale": 1.018876899120752,
+  "residual_moran_70_72m": 0.030918157788222655,
+  "nb1_vegetation": -0.0039849654136433895,
+  "nb1_shadow": 0.00368744518032505,
+  "spatial_vegetation": -0.0010903419793204395,
+  "spatial_shadow": 0.0038657308350782404
+}

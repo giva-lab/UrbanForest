@@ -1,0 +1,7 @@
+Outcome,Coefficient,Rank \hat R,Bulk ESS,Tail ESS
+Aggregate,Vegetation,1.0007,"6,753.0","5,980.4"
+Aggregate,Shadow,1.0010,"8,343.9","5,701.0"
+Theft,Vegetation,1.0002,"8,267.0","5,859.9"
+Theft,Shadow,1.0003,"9,274.2","6,465.0"
+Robbery,Vegetation,1.0014,"13,063.0","5,603.3"
+Robbery,Shadow,1.0002,"15,298.2","5,698.9"
