@@ -1,44 +1,66 @@
+
 # UrbanForest
 
-Repository hosting the datasets generated for the article **"Generating Urban Forest Datasets from Satellite Imagery: Application to the City of São Paulo"**.  
+Repository hosting urban vegetation datasets and reproducibility materials for research conducted in São Paulo, Brazil.
+
+## 🌳 Urban Forest Mapping
+
+This repository hosts the datasets generated for the article **"Generating Urban Forest Datasets from Satellite Imagery: Application to the City of São Paulo"**.
+
 Data were produced using CBERS-4A imagery and open-source tools, providing accurate and reproducible information on urban green cover distribution.
 
-## 🔬 Additional Research
+## 🔬 Urban Vegetation, Shadow Coverage, and Property Crime
 
 This repository also hosts the reproducibility materials for the manuscript:
 
 **"Fine-Scale Spatial Associations Between Urban Vegetation, Shadow Coverage, and Property Crime in São Paulo"**
 
-The complete analysis code, expected results, validation outputs, computational environment requirements, and reproducibility documentation are available in:
+The study investigates fine-scale spatial associations between satellite-derived vegetation, shadow coverage, and property crime across 26 central districts of São Paulo, using a 50 × 50 m grid.
+
+The computational materials include:
+
+- Frequentist negative-binomial regression models.
+- Road-network-adjusted analyses.
+- Spatial cross-validation.
+- Bayesian spatial negative-binomial models (BYM–NB1).
+- Bayesian prior-sensitivity analyses.
+- Spatial sensitivity analyses using 500 m, 1 km, and 2 km blocks for aggregated vehicle crime.
+- Complementary analyses of cellphone crime.
+- Reference results and Supplementary Tables S1–S5.
+- Computational environment requirements and execution instructions.
+
+All crime analysis materials are available in:
 
 ➡️ [`crime_analysis/`](crime_analysis/)
 
-The crime analysis investigates fine-scale spatial associations between urban vegetation, shadow coverage, and property crime across central districts of São Paulo. The repository includes the frequentist analyses and the spatial negative-binomial sensitivity models used in the manuscript.
+Execution instructions are provided in [`crime_analysis/README.txt`](crime_analysis/README.txt).
 
-Third-party source data required for full reproduction are not redistributed in this repository. Instructions describing the required input files and their placement are provided in the `crime_analysis` documentation.
+Third-party source data required for full reproduction are not redistributed in this repository.
 
 ## 📂 Repository Structure
 
-- `data/` → Main dataset files (CSV files with urban forest information)
-- `docs/` → Documentation and metadata description
-- `crime_analysis/` → Reproducibility materials for the crime, vegetation, and shadow analysis
-- `README.md` → Overview of the repository
-- `LICENSE` → License for dataset use
-
-## 📂 Contents
-
-- Urban forest datasets in CSV format
-- Metadata description files (to explain dataset columns and structure)
-- Reproducibility code and validation materials for the crime, vegetation, and shadow analysis
+| Directory or file | Description |
+|---|---|
+| [`data/`](data/) | Urban forest datasets |
+| [`docs/`](docs/) | Dataset documentation and metadata |
+| [`crime_analysis/`](crime_analysis/) | Crime analysis reproducibility materials |
+| [`crime_analysis/scripts/`](crime_analysis/scripts/) | Statistical analysis scripts |
+| [`crime_analysis/notebooks/`](crime_analysis/notebooks/) | Computational notebooks |
+| [`crime_analysis/sensitivity/`](crime_analysis/sensitivity/) | Prior and spatial sensitivity analyses |
+| [`crime_analysis/expected/`](crime_analysis/expected/) | Reference results and model diagnostics |
+| [`crime_analysis/supplementary/`](crime_analysis/supplementary/) | Supplementary Tables S1–S5 |
+| [`crime_analysis/requirements.txt`](crime_analysis/requirements.txt) | Computational dependencies |
+| [`crime_analysis/requirements-bayesian.txt`](crime_analysis/requirements-bayesian.txt) | Bayesian modeling dependencies |
+| [`crime_analysis/run.py`](crime_analysis/run.py) | Analysis execution script |
+| [`LICENSE`](LICENSE) | Repository license |
 
 ## 📖 Citation
 
 If you use the Urban Forest dataset, please cite:
 
-> Normando Amazonas, Rogério Negri, and Luis Gustavo Nonato. “Generating Urban Forest
-> Datasets from Satellite Imagery: Application to the City of São Paulo”. In: Conf. on Graphics, Patterns and Images (SIBGRAPI). 2025, pp. 1–6.
+> Normando Amazonas, Rogério Negri, and Luis Gustavo Nonato. “Generating Urban Forest Datasets from Satellite Imagery: Application to the City of São Paulo”. In: Conf. on Graphics, Patterns and Images (SIBGRAPI). 2025, pp. 1–6.
 
-The manuscript associated with the `crime_analysis/` materials is:
+The manuscript associated with the crime analysis materials is:
 
 > Normando Amazonas, Rogério Negri, and Luis Gustavo Nonato. “Fine-Scale Spatial Associations Between Urban Vegetation, Shadow Coverage, and Property Crime in São Paulo”. Manuscript.
 
